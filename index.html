@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1e293b" />
+  <title>Mes Habitudes</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Mes Habitudes</h1>
+    <p id="today-label" class="subtitle"></p>
+  </header>
+
+  <main>
+    <form id="add-form" class="add-form">
+      <input id="habit-name" type="text" placeholder="Nouvelle habitude (ex. Boire de l'eau)" required />
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <ul id="habit-list" class="habit-list"></ul>
+
+    <p id="empty-state" class="empty-state">Ajoute ta première habitude ci-dessus.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
