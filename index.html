@@ -16,15 +16,27 @@
     <p id="today-label" class="subtitle"></p>
   </header>
 
+  <nav class="tabs">
+    <button id="tab-today" class="tab active" data-view="today">Aujourd'hui</button>
+    <button id="tab-stats" class="tab" data-view="stats">Statistiques</button>
+  </nav>
+
   <main>
-    <form id="add-form" class="add-form">
-      <input id="habit-name" type="text" placeholder="Nouvelle habitude (ex. Boire de l'eau)" required />
-      <button type="submit">Ajouter</button>
-    </form>
+    <section id="view-today">
+      <form id="add-form" class="add-form">
+        <input id="habit-name" type="text" placeholder="Nouvelle habitude (ex. Boire de l'eau)" required />
+        <button type="submit">Ajouter</button>
+      </form>
 
-    <ul id="habit-list" class="habit-list"></ul>
+      <ul id="habit-list" class="habit-list"></ul>
 
-    <p id="empty-state" class="empty-state">Ajoute ta première habitude ci-dessus.</p>
+      <p id="empty-state" class="empty-state">Ajoute ta première habitude ci-dessus.</p>
+    </section>
+
+    <section id="view-stats" class="hidden">
+      <ul id="stats-list" class="habit-list"></ul>
+      <p id="stats-empty-state" class="empty-state">Ajoute une habitude pour voir ses statistiques.</p>
+    </section>
   </main>
 
   <script src="app.js"></script>
